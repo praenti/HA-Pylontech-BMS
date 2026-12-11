@@ -241,9 +241,6 @@ class TCPConsoleProtocol(ProtocolBase):
             # Error code
             error_code=pwr.error_code.value,
 
-            # Alarms - empty for console protocol
-            alarms={},
-
             # Cycle count - not available in console protocol
             cycle_count=None,
         )
