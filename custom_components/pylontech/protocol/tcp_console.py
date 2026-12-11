@@ -141,9 +141,13 @@ class TCPConsoleProtocol(ProtocolBase):
             max_discharge_current=info.max_discharge_current.value,
             bmu_modules=list(info.bmu_modules),
             bmu_pcbas=list(info.bmu_pcbas),
+
+            # The console protocol delivers only one overall battery.
+            # BMU 0 to BMU 4 are internal modules (Powercube towers), not seperated HA-Packs.
+            pack_count=1,
         )
 
-    async def get_battery_data(self) -> BatteryData:
+    async def get_battery_data(self, pack_id: int = 1) -> BatteryData:
         """Fetch current battery telemetry from pwr and unit commands.
 
         Returns:
