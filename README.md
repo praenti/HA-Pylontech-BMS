@@ -7,6 +7,7 @@
 
 A Home Assistant custom component for monitoring Pylontech (and compatible) high-voltage Battery Management Systems (BMS) via TCP console and binary protocols.
 Special build for SC0500 BMS with firmware: B52.33.0
+
 [releases-shield]: https://img.shields.io/github/release/jtubb/HA-Pylontech-BMS.svg?style=for-the-badge
 [releases]: https://github.com/jtubb/HA-Pylontech-BMS/releases
 [commits-shield]: https://img.shields.io/github/commit-activity/y/jtubb/HA-Pylontech-BMS.svg?style=for-the-badge
